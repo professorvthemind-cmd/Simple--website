@@ -1,0 +1,796 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidance & Counseling Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="text-center py-12">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">Student Support & Wellness Center</h1>
+                <p class="text-xl text-gray-600 mb-8">Providing guidance, counseling, and resources for your academic and personal success</p>
+                <a href="#appointment" class="bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Request Appointment</a>
+            </div>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="shield" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Anti-Bullying</h3>
+                    <p class="text-gray-600">Policies and resources to create a safe environment for all students.</p>
+                    <a href="#anti-bullying" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="heart" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Mental Health</h3>
+                    <p class="text-gray-600">Resources and support for emotional well-being and mental health.</p>
+                    <a href="#mental-health" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="briefcase" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Career Guidance</h3>
+                    <p class="text-gray-600">Tools and advice to help you plan your future career path.</p>
+                    <a href="#career-guidance" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="calendar" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Appointments</h3>
+                    <p class="text-gray-600">Schedule one-on-one sessions with our counselors.</p>
+                    <a href="#appointment" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Request now →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anti-Bullying Section -->
+        <section id="anti-bullying" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Anti-Bullying Policies</h2>
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-semibold mb-2">Our Commitment</h3>
+                    <p>We maintain a zero-tolerance policy against bullying in any form. Our school is committed to providing a safe learning environment for all students.</p>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">What Constitutes Bullying?</h3>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Verbal: Name-calling, teasing, threats</li>
+                        <li>Social: Spreading rumors, exclusion</li>
+                        <li>Physical: Hitting, pushing, damaging property</li>
+                        <li>Cyberbullying: Online harassment</li>
+                    </ul>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">Reporting Procedures</h3>
+                    <p>If you experience or witness bullying:</p>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Report immediately to any staff member</li>
+                        <li>Complete an incident report form</li>
+                        <li>Confidential counseling is available</li>
+                    </ol>
+                    
+                    <div class="mt-8 bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-blue-700 mb-2">Need Help Now?</h4>
+                        <p>Contact our 24/7 support line: <span class="font-bold">09361428165</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mental Health Resources -->
+        <section id="mental-health" class="py-12">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Mental Health Resources</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">On-Campus Support</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="clock" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Counseling Center Hours: Mon-Fri 8am-4pm</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Support groups meet weekly</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="phone" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Crisis hotline: 09361428165 from any campus phone</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">Online Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">MentalHealth.gov</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Crisis Text Line</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Mindfulness Exercises</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-4">Self-Care Tips</h3>
+                    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Sleep Well</h4>
+                            <p class="text-sm">Aim for 7-9 hours of quality sleep each night.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Stay Active</h4>
+                            <p class="text-sm">30 minutes of exercise can boost your mood.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Connect</h4>
+                            <p class="text-sm">Maintain social connections with friends and family.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Guidance -->
+        <section id="career-guidance" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Career Guidance</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Career Exploration</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="search" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Career assessment tests</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="book" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Major selection guidance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="briefcase" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Internship opportunities</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="file-text" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Resume and cover letter help</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="video" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Mock interview sessions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Networking events</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+        
+        <!-- Appointment Form -->
+        <section id="appointment" class="py-12">
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Request an Appointment</h2>
+                <form class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="first-name" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                            <input type="text" id="first-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="last-name" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                            <input type="text" id="last-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="student-id" class="block text-sm font-medium text-gray-700 mb-1">Student ID</label>
+                        <input type="text" id="student-id" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Service Needed</label>
+                        <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                            <option value="">Select a service</option>
+                            <option value="mental-health">Mental Health Counseling</option>
+                            <option value="career">Career Guidance</option>
+                            <option value="academic">Academic Counseling</option>
+                            <option value="bullying">Bullying Concern</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Additional Information</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <label class="flex items-start">
+                            <input type="checkbox" class="mt-1 mr-2">
+                            <span class="text-sm text-gray-700">I understand this is not an emergency service. For immediate help, please call 911 or our crisis line.</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html><style><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidance & Counseling Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="text-center py-12">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">Student Support & Wellness Center</h1>
+                <p class="text-xl text-gray-600 mb-8">Providing guidance, counseling, and resources for your academic and personal success</p>
+                <a href="#appointment" class="bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Request Appointment</a>
+            </div>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="shield" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Anti-Bullying</h3>
+                    <p class="text-gray-600">Policies and resources to create a safe environment for all students.</p>
+                    <a href="#anti-bullying" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="heart" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Mental Health</h3>
+                    <p class="text-gray-600">Resources and support for emotional well-being and mental health.</p>
+                    <a href="#mental-health" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="briefcase" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Career Guidance</h3>
+                    <p class="text-gray-600">Tools and advice to help you plan your future career path.</p>
+                    <a href="#career-guidance" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="calendar" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Appointments</h3>
+                    <p class="text-gray-600">Schedule one-on-one sessions with our counselors.</p>
+                    <a href="#appointment" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Request now →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anti-Bullying Section -->
+        <section id="anti-bullying" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Anti-Bullying Policies</h2>
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-semibold mb-2">Our Commitment</h3>
+                    <p>We maintain a zero-tolerance policy against bullying in any form. Our school is committed to providing a safe learning environment for all students.</p>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">What Constitutes Bullying?</h3>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Verbal: Name-calling, teasing, threats</li>
+                        <li>Social: Spreading rumors, exclusion</li>
+                        <li>Physical: Hitting, pushing, damaging property</li>
+                        <li>Cyberbullying: Online harassment</li>
+                    </ul>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">Reporting Procedures</h3>
+                    <p>If you experience or witness bullying:</p>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Report immediately to any staff member</li>
+                        <li>Complete an incident report form</li>
+                        <li>Confidential counseling is available</li>
+                    </ol>
+                    
+                    <div class="mt-8 bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-blue-700 mb-2">Need Help Now?</h4>
+                        <p>Contact our 24/7 support line: <span class="font-bold">1-800-555-HELP</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mental Health Resources -->
+        <section id="mental-health" class="py-12">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Mental Health Resources</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">On-Campus Support</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="clock" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Counseling Center Hours: Mon-Fri 8am-4pm</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Support groups meet weekly</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="phone" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Crisis hotline: Ext. 5555 from any campus phone</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">Online Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">MentalHealth.gov</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Crisis Text Line</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Mindfulness Exercises</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-4">Self-Care Tips</h3>
+                    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Sleep Well</h4>
+                            <p class="text-sm">Aim for 7-9 hours of quality sleep each night.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Stay Active</h4>
+                            <p class="text-sm">30 minutes of exercise can boost your mood.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Connect</h4>
+                            <p class="text-sm">Maintain social connections with friends and family.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Guidance -->
+        <section id="career-guidance" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Career Guidance</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Career Exploration</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="search" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Career assessment tests</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="book" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Major selection guidance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="briefcase" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Internship opportunities</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="file-text" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Resume and cover letter help</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="video" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Mock interview sessions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Networking events</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Upcoming Events</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-700 rounded-lg p-2 mr-4 text-center min-w-[60px]">
+                                <div class="font-bold">15</div>
+                                <div class="text-xs">OCT</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Career Fair 2023</h4>
+                                <p class="text-sm text-gray-600">10am-2pm in the Student Center</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-700 rounded-lg p-2 mr-4 text-center min-w-[60px]">
+                                <div class="font-bold">22</div>
+                                <div class="text-xs">OCT</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Resume Workshop</h4>
+                                <p class="text-sm text-gray-600">3pm-4:30pm in Library Room 203</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Form -->
+        <section id="appointment" class="py-12">
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Request an Appointment</h2>
+                <form class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="first-name" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                            <input type="text" id="first-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="last-name" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                            <input type="text" id="last-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="student-id" class="block text-sm font-medium text-gray-700 mb-1">Student ID</label>
+                        <input type="text" id="student-id" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Service Needed</label>
+                        <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                            <option value="">Select a service</option>
+                            <option value="mental-health">Mental Health Counseling</option>
+                            <option value="career">Career Guidance</option>
+                            <option value="academic">Academic Counseling</option>
+                            <option value="bullying">Bullying Concern</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Additional Information</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <label class="flex items-start">
+                            <input type="checkbox" class="mt-1 mr-2">
+                            <span class="text-sm text-gray-700">I understand this is not an emergency service. For immediate help, please call 911 or our crisis line.</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html></style><script><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guidance & Counseling Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="text-center py-12">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">Student Support & Wellness Center</h1>
+                <p class="text-xl text-gray-600 mb-8">Providing guidance, counseling, and resources for your academic and personal success</p>
+                <a href="#appointment" class="bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Request Appointment</a>
+            </div>
+        </section>
+
+        <!-- Services Grid -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="shield" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Anti-Bullying</h3>
+                    <p class="text-gray-600">Policies and resources to create a safe environment for all students.</p>
+                    <a href="#anti-bullying" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="heart" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Mental Health</h3>
+                    <p class="text-gray-600">Resources and support for emotional well-being and mental health.</p>
+                    <a href="#mental-health" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="briefcase" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Career Guidance</h3>
+                    <p class="text-gray-600">Tools and advice to help you plan your future career path.</p>
+                    <a href="#career-guidance" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Learn more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <i data-feather="calendar" class="w-10 h-10 text-blue-500 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Appointments</h3>
+                    <p class="text-gray-600">Schedule one-on-one sessions with our counselors.</p>
+                    <a href="#appointment" class="text-blue-500 hover:text-blue-600 mt-4 inline-block">Request now →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Anti-Bullying Section -->
+        <section id="anti-bullying" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Anti-Bullying Policies</h2>
+                <div class="prose max-w-none">
+                    <h3 class="text-xl font-semibold mb-2">Our Commitment</h3>
+                    <p>We maintain a zero-tolerance policy against bullying in any form. Our school is committed to providing a safe learning environment for all students.</p>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">What Constitutes Bullying?</h3>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Verbal: Name-calling, teasing, threats</li>
+                        <li>Social: Spreading rumors, exclusion</li>
+                        <li>Physical: Hitting, pushing, damaging property</li>
+                        <li>Cyberbullying: Online harassment</li>
+                    </ul>
+                    
+                    <h3 class="text-xl font-semibold mt-6 mb-2">Reporting Procedures</h3>
+                    <p>If you experience or witness bullying:</p>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Report immediately to any staff member</li>
+                        <li>Complete an incident report form</li>
+                        <li>Confidential counseling is available</li>
+                    </ol>
+                    
+                    <div class="mt-8 bg-blue-50 p-4 rounded-lg">
+                        <h4 class="font-semibold text-blue-700 mb-2">Need Help Now?</h4>
+                        <p>Contact our 24/7 support line: <span class="font-bold">1-800-555-HELP</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mental Health Resources -->
+        <section id="mental-health" class="py-12">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Mental Health Resources</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">On-Campus Support</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="clock" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Counseling Center Hours: Mon-Fri 8am-4pm</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Support groups meet weekly</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="phone" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Crisis hotline: Ext. 5555 from any campus phone</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">Online Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">MentalHealth.gov</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Crisis Text Line</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="globe" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <a href="#" class="text-blue-500 hover:underline">Mindfulness Exercises</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="text-xl font-semibold mb-4">Self-Care Tips</h3>
+                    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Sleep Well</h4>
+                            <p class="text-sm">Aim for 7-9 hours of quality sleep each night.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Stay Active</h4>
+                            <p class="text-sm">30 minutes of exercise can boost your mood.</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Connect</h4>
+                            <p class="text-sm">Maintain social connections with friends and family.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Guidance -->
+        <section id="career-guidance" class="py-12 bg-white rounded-xl shadow-sm mb-8">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Career Guidance</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Career Exploration</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="search" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Career assessment tests</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="book" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Major selection guidance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="briefcase" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Internship opportunities</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Resources</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="file-text" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Resume and cover letter help</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="video" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Mock interview sessions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="users" class="w-5 h-5 text-blue-500 mr-2 mt-0.5"></i>
+                                <span>Networking events</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 bg-blue-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Upcoming Events</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-700 rounded-lg p-2 mr-4 text-center min-w-[60px]">
+                                <div class="font-bold">15</div>
+                                <div class="text-xs">OCT</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Career Fair 2023</h4>
+                                <p class="text-sm text-gray-600">10am-2pm in the Student Center</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 text-blue-700 rounded-lg p-2 mr-4 text-center min-w-[60px]">
+                                <div class="font-bold">22</div>
+                                <div class="text-xs">OCT</div>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Resume Workshop</h4>
+                                <p class="text-sm text-gray-600">3pm-4:30pm in Library Room 203</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Form -->
+        <section id="appointment" class="py-12">
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Request an Appointment</h2>
+                <form class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="first-name" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                            <input type="text" id="first-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="last-name" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                            <input type="text" id="last-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="student-id" class="block text-sm font-medium text-gray-700 mb-1">Student ID</label>
+                        <input type="text" id="student-id" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Service Needed</label>
+                        <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500">
+                            <option value="">Select a service</option>
+                            <option value="mental-health">Mental Health Counseling</option>
+                            <option value="career">Career Guidance</option>
+                            <option value="academic">Academic Counseling</option>
+                            <option value="bullying">Bullying Concern</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Additional Information</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <label class="flex items-start">
+                            <input type="checkbox" class="mt-1 mr-2">
+                            <span class="text-sm text-gray-700">I understand this is not an emergency service. For immediate help, please call 911 or our crisis line.</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-lg transition duration-300">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html></script>
